@@ -1,0 +1,6 @@
+@КУРСОВА_РОБОТА_НОВА_2_HostAddress = http://localhost:5159
+
+GET {{КУРСОВА_РОБОТА_НОВА_2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
